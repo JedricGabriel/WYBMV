@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a0dad, #b266ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(255,255,255,0.3);
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.yes-btn {
+    background-color: #d291ff;
+    color: white;
+}
+
+.yes-btn:hover {
+    background-color: #ffccff;
+    transform: scale(1.1);
+}
+
+.no-btn {
+    background-color: #4b0082;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+#messageBox {
+    margin-top: 25px;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6a0dad, #b266ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    position: relative;
+}
+
+.butterfly {
+    position: absolute;
+    font-size: 30px;
+    opacity: 0.8;
+    top: 100%;
+    animation: floatUp 8s linear infinite;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    100% {
+        transform: translateY(-120vh) translateX(60px);
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+}
